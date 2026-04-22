@@ -1449,3 +1449,658 @@ body {
         padding-bottom: 20px;
     }
 }
+
+/* Invest Page Styles */
+.invest-content {
+    padding-top: 10px;
+}
+
+.invest-section {
+    padding: 16px;
+    border-bottom: 1px solid #eeeeee;
+}
+
+/* Portfolio Card */
+.portfolio-card {
+    background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+    border-radius: var(--border-radius);
+    padding: 28px 20px;
+    color: white;
+    margin-bottom: 16px;
+    box-shadow: 0 6px 20px rgba(102, 126, 234, 0.3);
+    position: relative;
+    overflow: hidden;
+}
+
+.portfolio-card::before {
+    content: '';
+    position: absolute;
+    top: -50%;
+    right: -50%;
+    width: 250px;
+    height: 250px;
+    background: rgba(255, 255, 255, 0.1);
+    border-radius: 50%;
+}
+
+.portfolio-card::after {
+    content: '';
+    position: absolute;
+    bottom: -100px;
+    left: -100px;
+    width: 200px;
+    height: 200px;
+    background: rgba(255, 255, 255, 0.05);
+    border-radius: 50%;
+}
+
+.portfolio-label {
+    font-size: 13px;
+    font-weight: 600;
+    opacity: 0.9;
+    position: relative;
+    z-index: 1;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.portfolio-amount {
+    font-size: 48px;
+    font-weight: 800;
+    margin-top: 8px;
+    position: relative;
+    z-index: 1;
+    font-family: 'Courier New', monospace;
+}
+
+.portfolio-change {
+    font-size: 14px;
+    font-weight: 600;
+    margin-top: 4px;
+    position: relative;
+    z-index: 1;
+}
+
+.portfolio-change.positive {
+    color: #4ade80;
+}
+
+.portfolio-change.negative {
+    color: #f87171;
+}
+
+.portfolio-actions {
+    display: flex;
+    gap: 8px;
+    margin-top: 16px;
+    position: relative;
+    z-index: 1;
+}
+
+.portfolio-btn {
+    background: rgba(255, 255, 255, 0.2);
+    border: 1px solid rgba(255, 255, 255, 0.4);
+    color: white;
+    padding: 8px 16px;
+    border-radius: 6px;
+    font-size: 12px;
+    font-weight: 600;
+    cursor: pointer;
+    transition: all 0.3s ease;
+}
+
+.portfolio-btn.secondary {
+    background: rgba(255, 255, 255, 0.1);
+}
+
+.portfolio-btn:hover {
+    background: rgba(255, 255, 255, 0.3);
+    transform: scale(1.05);
+}
+
+/* Invest Stats */
+.invest-stats {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    gap: 12px;
+}
+
+.invest-stat {
+    background: var(--light-bg);
+    border-radius: 10px;
+    padding: 14px;
+    text-align: center;
+}
+
+.stat-icon {
+    font-size: 20px;
+    margin-bottom: 6px;
+}
+
+.invest-stat-value {
+    font-size: 18px;
+    font-weight: 700;
+    color: var(--primary-color);
+    margin-bottom: 4px;
+}
+
+.invest-stat-label {
+    font-size: 11px;
+    color: #666;
+    font-weight: 500;
+}
+
+/* Investment Tabs */
+.invest-tabs {
+    display: flex;
+    background: var(--light-bg);
+    border-radius: var(--border-radius);
+    padding: 4px;
+    margin-bottom: 16px;
+}
+
+.invest-tab {
+    flex: 1;
+    background: none;
+    border: none;
+    padding: 12px 8px;
+    border-radius: 8px;
+    font-size: 12px;
+    font-weight: 600;
+    color: #666;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 4px;
+}
+
+.invest-tab.active {
+    background: white;
+    color: var(--primary-color);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.tab-icon {
+    font-size: 16px;
+}
+
+.tab-label {
+    font-size: 10px;
+}
+
+/* Holdings List */
+.holdings-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.holding-card {
+    background: white;
+    border-radius: var(--border-radius);
+    padding: 16px;
+    border: 1px solid #eee;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.holding-card:hover {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    border-color: var(--primary-color);
+    transform: translateY(-2px);
+}
+
+.holding-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 12px;
+}
+
+.holding-info {
+    flex: 1;
+}
+
+.holding-symbol {
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--primary-color);
+    margin-bottom: 2px;
+}
+
+.holding-name {
+    font-size: 12px;
+    color: #666;
+    font-weight: 500;
+}
+
+.holding-price {
+    text-align: right;
+}
+
+.current-price {
+    font-size: 16px;
+    font-weight: 700;
+    color: var(--dark-text);
+    margin-bottom: 2px;
+}
+
+.price-change {
+    font-size: 12px;
+    font-weight: 600;
+}
+
+.price-change.positive {
+    color: var(--success-color);
+}
+
+.price-change.negative {
+    color: var(--danger-color);
+}
+
+.holding-details {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 12px;
+    padding-top: 12px;
+    border-top: 1px solid #f0f0f0;
+}
+
+.detail-item {
+    text-align: center;
+}
+
+.detail-label {
+    font-size: 10px;
+    color: #666;
+    font-weight: 500;
+    margin-bottom: 4px;
+}
+
+.detail-value {
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--dark-text);
+}
+
+.detail-value.positive {
+    color: var(--success-color);
+}
+
+.detail-value.negative {
+    color: var(--danger-color);
+}
+
+/* Market Platforms */
+.market-platforms {
+    display: flex;
+    background: var(--light-bg);
+    border-radius: var(--border-radius);
+    padding: 4px;
+    margin-bottom: 16px;
+}
+
+.platform-btn {
+    flex: 1;
+    background: none;
+    border: none;
+    padding: 12px 8px;
+    border-radius: 8px;
+    font-size: 12px;
+    font-weight: 600;
+    color: #666;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 6px;
+}
+
+.platform-btn.active {
+    background: white;
+    color: var(--primary-color);
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+}
+
+.platform-logo {
+    font-size: 14px;
+}
+
+.platform-name {
+    font-size: 11px;
+}
+
+/* Market List */
+.market-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.market-card {
+    background: white;
+    border-radius: var(--border-radius);
+    padding: 16px;
+    border: 1px solid #eee;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.market-card:hover {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    border-color: var(--primary-color);
+    transform: translateY(-2px);
+}
+
+.market-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    margin-bottom: 12px;
+}
+
+.market-title {
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--dark-text);
+    line-height: 1.4;
+    flex: 1;
+    margin-right: 8px;
+}
+
+.market-platform-badge {
+    background: var(--primary-color);
+    color: white;
+    padding: 4px 8px;
+    border-radius: 4px;
+    font-size: 10px;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+.market-details {
+    margin-bottom: 12px;
+}
+
+.market-odds {
+    display: flex;
+    gap: 12px;
+    margin-bottom: 8px;
+}
+
+.odds-item {
+    flex: 1;
+    text-align: center;
+    padding: 8px;
+    background: var(--light-bg);
+    border-radius: 6px;
+}
+
+.odds-label {
+    font-size: 11px;
+    font-weight: 700;
+    color: var(--dark-text);
+    margin-bottom: 4px;
+}
+
+.odds-value {
+    font-size: 14px;
+    font-weight: 800;
+    color: var(--primary-color);
+    margin-bottom: 2px;
+}
+
+.odds-price {
+    font-size: 10px;
+    color: #666;
+    font-weight: 600;
+}
+
+.market-expiry {
+    font-size: 11px;
+    color: #666;
+    font-weight: 500;
+}
+
+.market-position {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 8px;
+    border-top: 1px solid #f0f0f0;
+}
+
+.position-label {
+    font-size: 11px;
+    color: #666;
+    font-weight: 500;
+}
+
+.position-amount {
+    font-size: 12px;
+    font-weight: 700;
+    color: var(--primary-color);
+}
+
+/* Watchlist Grid */
+.watchlist-grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 12px;
+}
+
+.watchlist-item {
+    background: white;
+    border-radius: var(--border-radius);
+    padding: 12px;
+    border: 1px solid #eee;
+    transition: all 0.3s ease;
+    cursor: pointer;
+}
+
+.watchlist-item:hover {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    border-color: var(--primary-color);
+    transform: translateY(-2px);
+}
+
+.watchlist-symbol {
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--primary-color);
+    margin-bottom: 4px;
+}
+
+.watchlist-name {
+    font-size: 12px;
+    color: #666;
+    font-weight: 500;
+    margin-bottom: 8px;
+}
+
+.watchlist-price {
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--dark-text);
+    margin-bottom: 2px;
+}
+
+.watchlist-change {
+    font-size: 11px;
+    font-weight: 600;
+}
+
+.watchlist-change.positive {
+    color: var(--success-color);
+}
+
+.watchlist-change.negative {
+    color: var(--danger-color);
+}
+
+/* Transactions List */
+.transactions-list {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.transaction-item {
+    background: white;
+    border-radius: var(--border-radius);
+    padding: 12px;
+    border: 1px solid #eee;
+    transition: all 0.3s ease;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.transaction-item:hover {
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    border-color: var(--primary-color);
+}
+
+.transaction-icon {
+    font-size: 20px;
+    width: 32px;
+    text-align: center;
+}
+
+.transaction-details {
+    flex: 1;
+}
+
+.transaction-type {
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--dark-text);
+    margin-bottom: 2px;
+}
+
+.transaction-time {
+    font-size: 11px;
+    color: #666;
+}
+
+.transaction-amount {
+    font-size: 14px;
+    font-weight: 700;
+    color: var(--dark-text);
+}
+
+.transaction-amount.positive {
+    color: var(--success-color);
+}
+
+.transaction-amount.negative {
+    color: var(--danger-color);
+}
+
+/* Hidden Utility Class */
+.hidden {
+    display: none !important;
+}
+
+/* Notification Styles */
+.notification {
+    position: fixed;
+    top: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+    background: var(--dark-text);
+    color: white;
+    padding: 12px 20px;
+    border-radius: var(--border-radius);
+    font-size: 14px;
+    font-weight: 600;
+    z-index: 1000;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.3);
+    animation: slideDown 0.3s ease;
+}
+
+@keyframes slideDown {
+    from {
+        transform: translateX(-50%) translateY(-100%);
+        opacity: 0;
+    }
+    to {
+        transform: translateX(-50%) translateY(0);
+        opacity: 1;
+    }
+}
+
+@keyframes slideUp {
+    from {
+        transform: translateX(-50%) translateY(100%);
+        opacity: 0;
+    }
+    to {
+        transform: translateX(-50%) translateY(0);
+        opacity: 1;
+    }
+}
+
+/* Pulse Animation */
+@keyframes pulse {
+    0% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.05);
+    }
+    100% {
+        transform: scale(1);
+    }
+}
+
+/* Responsive Design for Invest Page */
+@media (max-width: 480px) {
+    .invest-stats {
+        grid-template-columns: 1fr 1fr;
+        gap: 8px;
+    }
+
+    .invest-stat {
+        padding: 12px;
+    }
+
+    .invest-stat-value {
+        font-size: 16px;
+    }
+
+    .invest-stat-label {
+        font-size: 10px;
+    }
+
+    .holding-details {
+        grid-template-columns: 1fr 1fr;
+        gap: 8px;
+    }
+
+    .market-odds {
+        flex-direction: column;
+        gap: 8px;
+    }
+
+    .odds-item {
+        padding: 6px;
+    }
+
+    .watchlist-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .transaction-item {
+        padding: 10px;
+        gap: 8px;
+    }
+
+    .transaction-icon {
+        font-size: 18px;
+        width: 28px;
+    }
+}
