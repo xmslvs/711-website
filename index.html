@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>7/11 Stanford - College Campus Store Flash Deals</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Main App Container -->
+    <div class="app-container">
+        <!-- Header -->
+        <header class="header">
+            <div class="header-top">
+                <div class="location-selector">
+                    <span class="location-icon">📍</span>
+                    <div class="location-info">
+                        <div class="location-label">Stanford University</div>
+                        <div class="location-detail">Memorial Church Area</div>
+                    </div>
+                    <span class="dropdown-arrow">▼</span>
+                </div>
+                <div class="header-actions">
+                    <button class="search-btn" id="searchBtn">🔍</button>
+                    <button class="notification-btn" id="notificationBtn">🔔</button>
+                </div>
+            </div>
+        </header>
+
+        <!-- Main Content with Scrollable Sections -->
+        <main class="main-content">
+            <!-- Hot Deals Section -->
+            <section class="deals-section">
+                <div class="section-header">
+                    <h2>🔥 Hot Deals</h2>
+                    <a href="#" class="see-all">See All →</a>
+                </div>
+                <div class="gallery-scroll" id="hotDealsGallery">
+                    <div class="deal-card">
+                        <div class="card-image summer-energy">
+                            <div class="discount-badge">-40%</div>
+                        </div>
+                        <div class="card-content">
+                            <h3>Monster Energy</h3>
+                            <p class="original-price"><strike>$2.99</strike></p>
+                            <p class="sale-price">$1.79</p>
+                            <p class="timer">⏱️ Expires in 2h</p>
+                        </div>
+                    </div>
+
+                    <div class="deal-card">
+                        <div class="card-image pizza">
+                            <div class="discount-badge">-35%</div>
+                        </div>
+                        <div class="card-content">
+                            <h3>Hot Pizza Slice</h3>
+                            <p class="original-price"><strike>$3.50</strike></p>
+                            <p class="sale-price">$2.28</p>
+                            <p class="timer">⏱️ Expires in 4h</p>
+                        </div>
+                    </div>
+
+                    <div class="deal-card">
+                        <div class="card-image donut">
+                            <div class="discount-badge">Buy 2 Get 1</div>
+                        </div>
+                        <div class="card-content">
+                            <h3>Fresh Donuts</h3>
+                            <p class="original-price"><strike>$4.50</strike></p>
+                            <p class="sale-price">$3.00</p>
+                            <p class="timer">⏱️ Expires in 6h</p>
+                        </div>
+                    </div>
+
+                    <div class="deal-card">
+                        <div class="card-image coffee">
+                            <div class="discount-badge">-30%</div>
+                        </div>
+                        <div class="card-content">
+                            <h3>Iced Coffee</h3>
+                            <p class="original-price"><strike>$2.49</strike></p>
+                            <p class="sale-price">$1.74</p>
+                            <p class="timer">⏱️ Expires in 8h</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Stanford Specials Section -->
+            <section class="deals-section">
+                <div class="section-header">
+                    <h2>🦁 Stanford Specials</h2>
+                    <a href="#" class="see-all">See All →</a>
+                </div>
+                <div class="gallery-scroll" id="stanfordSpecialsGallery">
+                    <div class="deal-card">
+                        <div class="card-image snack-pack">
+                            <div class="discount-badge">Stanford Exclusive</div>
+                        </div>
+                        <div class="card-content">
+                            <h3>Cardinal Snack Pack</h3>
+                            <p class="original-price"><strike>$5.99</strike></p>
+                            <p class="sale-price">$3.99</p>
+                            <p class="timer">📦 Free Delivery</p>
+                        </div>
+                    </div>
+
+                    <div class="deal-card">
+                        <div class="card-image sandwich">
+                            <div class="discount-badge">Lunch Special</div>
+                        </div>
+                        <div class="card-content">
+                            <h3>Deli Sandwich</h3>
+                            <p class="original-price"><strike>$6.49</strike></p>
+                            <p class="sale-price">$4.49</p>
+                            <p class="timer">🕐 11am-2pm</p>
+                        </div>
+                    </div>
+
+                    <div class="deal-card">
+                        <div class="card-image combo">
+                            <div class="discount-badge">Mega Combo</div>
+                        </div>
+                        <div class="card-content">
+                            <h3>Drink + Snack Combo</h3>
+                            <p class="original-price"><strike>$4.98</strike></p>
+                            <p class="sale-price">$3.49</p>
+                            <p class="timer">⭐ 100 Rewards</p>
+                        </div>
+                    </div>
+
+                    <div class="deal-card">
+                        <div class="card-image smoothie">
+                            <div class="discount-badge">Health Choice</div>
+                        </div>
+                        <div class="card-content">
+                            <h3>Fresh Smoothie</h3>
+                            <p class="original-price"><strike>$5.49</strike></p>
+                            <p class="sale-price">$3.99</p>
+                            <p class="timer">⏱️ Limited Time</p>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Cross-University Rewards Section -->
+            <section class="deals-section">
+                <div class="section-header">
+                    <h2>🎓 Campus Rewards Program</h2>
+                    <a href="#" class="see-all">See All →</a>
+                </div>
+                <div class="rewards-banner">
+                    <div class="rewards-content">
+                        <h3>Earn Points, Save Everywhere</h3>
+                        <p>Earn 10 points per $1 spent at any Campus 711 store nationwide</p>
+                        <button class="cta-button">Enroll Now</button>
+                    </div>
+                </div>
+                <div class="gallery-scroll" id="rewardsGallery">
+                    <div class="reward-card">
+                        <div class="reward-icon">🎁</div>
+                        <h3>$5 Reward</h3>
+                        <p class="points">500 Points</p>
+                        <button class="redeem-btn">Redeem</button>
+                    </div>
+
+                    <div class="reward-card">
+                        <div class="reward-icon">☕</div>
+                        <h3>Free Coffee</h3>
+                        <p class="points">300 Points</p>
+                        <button class="redeem-btn">Redeem</button>
+                    </div>
+
+                    <div class="reward-card">
+                        <div class="reward-icon">🍕</div>
+                        <h3>Free Pizza Slice</h3>
+                        <p class="points">250 Points</p>
+                        <button class="redeem-btn">Redeem</button>
+                    </div>
+
+                    <div class="reward-card">
+                        <div class="reward-icon">🏆</div>
+                        <h3>$10 Bonus</h3>
+                        <p class="points">1000 Points</p>
+                        <button class="redeem-btn">Redeem</button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Partner Universities Section -->
+            <section class="deals-section">
+                <div class="section-header">
+                    <h2>🌍 Partner Universities</h2>
+                    <a href="#" class="see-all">See All →</a>
+                </div>
+                <div class="gallery-scroll" id="universitiesGallery">
+                    <div class="university-card active">
+                        <div class="uni-logo">🦁</div>
+                        <h3>Stanford</h3>
+                        <p class="location">Palo Alto, CA</p>
+                        <p class="stores">3 Stores</p>
+                    </div>
+
+                    <div class="university-card">
+                        <div class="uni-logo">🐻</div>
+                        <h3>UC Berkeley</h3>
+                        <p class="location">Berkeley, CA</p>
+                        <p class="stores">5 Stores</p>
+                    </div>
+
+                    <div class="university-card">
+                        <div class="uni-logo">🐴</div>
+                        <h3>Harvard</h3>
+                        <p class="location">Cambridge, MA</p>
+                        <p class="stores">4 Stores</p>
+                    </div>
+
+                    <div class="university-card">
+                        <div class="uni-logo">🪶</div>
+                        <h3>Yale</h3>
+                        <p class="location">New Haven, CT</p>
+                        <p class="stores">2 Stores</p>
+                    </div>
+
+                    <div class="university-card">
+                        <div class="uni-logo">🔴</div>
+                        <h3>MIT</h3>
+                        <p class="location">Cambridge, MA</p>
+                        <p class="stores">3 Stores</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Delivery Options Section -->
+            <section class="deals-section">
+                <div class="section-header">
+                    <h2>🚚 Quick Delivery</h2>
+                    <a href="#" class="see-all">See All →</a>
+                </div>
+                <div class="delivery-options">
+                    <div class="delivery-option">
+                        <div class="delivery-icon">⚡</div>
+                        <h3>Express (15 min)</h3>
+                        <p>$0 delivery fee on first order</p>
+                    </div>
+                    <div class="delivery-option">
+                        <div class="delivery-icon">🚴</div>
+                        <h3>Standard (30 min)</h3>
+                        <p>Free over $15</p>
+                    </div>
+                    <div class="delivery-option">
+                        <div class="delivery-icon">🛒</div>
+                        <h3>In-Store Pickup</h3>
+                        <p>Ready in 5 minutes</p>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- Bottom Navigation Toolbar -->
+        <nav class="nav-toolbar">
+            <button class="nav-btn active" data-tab="items">
+                <span class="nav-icon">🛍️</span>
+                <span class="nav-label">Items</span>
+            </button>
+            <button class="nav-btn" data-tab="delivery">
+                <span class="nav-icon">🚚</span>
+                <span class="nav-label">Delivery</span>
+            </button>
+            <button class="nav-btn" data-tab="deals">
+                <span class="nav-icon">🎉</span>
+                <span class="nav-label">Deals</span>
+            </button>
+            <button class="nav-btn" data-tab="rewards">
+                <span class="nav-icon">⭐</span>
+                <span class="nav-label">Rewards</span>
+            </button>
+            <button class="nav-btn" data-tab="account">
+                <span class="nav-icon">👤</span>
+                <span class="nav-label">Account</span>
+            </button>
+        </nav>
+    </div>
+
+    <!-- Modal for University Selection -->
+    <div id="universityModal" class="modal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2>Select Your Campus</h2>
+                <button class="close-btn">&times;</button>
+            </div>
+            <div class="modal-body">
+                <div class="university-list">
+                    <div class="uni-item active" data-university="Stanford">🦁 Stanford University</div>
+                    <div class="uni-item" data-university="Berkeley">🐻 UC Berkeley</div>
+                    <div class="uni-item" data-university="Harvard">🐴 Harvard University</div>
+                    <div class="uni-item" data-university="Yale">🪶 Yale University</div>
+                    <div class="uni-item" data-university="MIT">🔴 MIT</div>
+                    <div class="uni-item" data-university="Stanford">📍 More Universities →</div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
