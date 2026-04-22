@@ -1,0 +1,690 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>711 Campus - Invest & Trade</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <!-- Main App Container -->
+    <div class="app-container">
+        <!-- Header -->
+        <header class="header">
+            <div class="header-top">
+                <div class="location-selector">
+                    <span class="location-icon">📍</span>
+                    <div class="location-info">
+                        <div class="location-label">Stanford University</div>
+                        <div class="location-detail">Memorial Church Area</div>
+                    </div>
+                    <span class="dropdown-arrow">▼</span>
+                </div>
+                <div class="header-actions">
+                    <button class="search-btn" id="searchBtn">🔍</button>
+                    <button class="notification-btn" id="notificationBtn">🔔</button>
+                </div>
+            </div>
+        </header>
+
+        <!-- Main Content -->
+        <main class="main-content invest-content">
+            <!-- Portfolio Header -->
+            <section class="invest-section">
+                <h2 class="page-title">💼 Invest & Trade</h2>
+                
+                <!-- Portfolio Overview Card -->
+                <div class="portfolio-card">
+                    <div class="portfolio-label">Total Portfolio Value</div>
+                    <div class="portfolio-amount">$12,450.75</div>
+                    <div class="portfolio-change positive">↑ +$548.32 (+4.6%) Today</div>
+                    <div class="portfolio-actions">
+                        <button class="portfolio-btn" id="depositBtn">Deposit 💰</button>
+                        <button class="portfolio-btn secondary" id="withdrawBtn">Withdraw 💳</button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Quick Stats -->
+            <section class="invest-section">
+                <div class="invest-stats">
+                    <div class="invest-stat">
+                        <div class="stat-icon">📈</div>
+                        <div class="invest-stat-value">+12.3%</div>
+                        <div class="invest-stat-label">YTD Return</div>
+                    </div>
+                    <div class="invest-stat">
+                        <div class="stat-icon">🔄</div>
+                        <div class="invest-stat-value">87</div>
+                        <div class="invest-stat-label">Total Trades</div>
+                    </div>
+                    <div class="invest-stat">
+                        <div class="stat-icon">🎯</div>
+                        <div class="invest-stat-value">45</div>
+                        <div class="invest-stat-label">Holdings</div>
+                    </div>
+                    <div class="invest-stat">
+                        <div class="stat-icon">⚡</div>
+                        <div class="invest-stat-value">$892</div>
+                        <div class="invest-stat-label">Cash Available</div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Investment Categories Tabs -->
+            <section class="invest-section">
+                <div class="invest-tabs">
+                    <button class="invest-tab active" data-category="stocks">
+                        <span class="tab-icon">📊</span>
+                        <span class="tab-label">Stocks</span>
+                    </button>
+                    <button class="invest-tab" data-category="etfs">
+                        <span class="tab-icon">🏢</span>
+                        <span class="tab-label">ETFs</span>
+                    </button>
+                    <button class="invest-tab" data-category="crypto">
+                        <span class="tab-icon">₿</span>
+                        <span class="tab-label">Crypto</span>
+                    </button>
+                    <button class="invest-tab" data-category="prediction">
+                        <span class="tab-icon">🎲</span>
+                        <span class="tab-label">Predictions</span>
+                    </button>
+                </div>
+            </section>
+
+            <!-- Stocks Section -->
+            <section class="invest-section" id="stocks-section">
+                <div class="section-header">
+                    <h3>📊 Your Stocks</h3>
+                    <a href="#" class="see-all">+ Add Stock →</a>
+                </div>
+
+                <!-- Stock Holdings List -->
+                <div class="holdings-list">
+                    <!-- Stock Item 1 -->
+                    <div class="holding-card">
+                        <div class="holding-header">
+                            <div class="holding-info">
+                                <div class="holding-symbol">AAPL</div>
+                                <div class="holding-name">Apple Inc.</div>
+                            </div>
+                            <div class="holding-price">
+                                <div class="current-price">$189.45</div>
+                                <div class="price-change positive">+2.15%</div>
+                            </div>
+                        </div>
+                        <div class="holding-details">
+                            <div class="detail-item">
+                                <span class="detail-label">Shares</span>
+                                <span class="detail-value">5</span>
+                            </div>
+                            <div class="detail-item">
+                                <span class="detail-label">Value</span>
+                                <span class="detail-value">$947.25</span>
+                            </div>
+                            <div class="detail-item">
+                                <span class="detail-label">Gain/Loss</span>
+                                <span class="detail-value positive">+$78.50</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Stock Item 2 -->
+                    <div class="holding-card">
+                        <div class="holding-header">
+                            <div class="holding-info">
+                                <div class="holding-symbol">MSFT</div>
+                                <div class="holding-name">Microsoft Corp.</div>
+                            </div>
+                            <div class="holding-price">
+                                <div class="current-price">$376.50</div>
+                                <div class="price-change positive">+1.89%</div>
+                            </div>
+                        </div>
+                        <div class="holding-details">
+                            <div class="detail-item">
+                                <span class="detail-label">Shares</span>
+                                <span class="detail-value">3</span>
+                            </div>
+                            <div class="detail-item">
+                                <span class="detail-label">Value</span>
+                                <span class="detail-value">$1,129.50</span>
+                            </div>
+                            <div class="detail-item">
+                                <span class="detail-label">Gain/Loss</span>
+                                <span class="detail-value positive">+$104.25</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Stock Item 3 -->
+                    <div class="holding-card">
+                        <div class="holding-header">
+                            <div class="holding-info">
+                                <div class="holding-symbol">TSLA</div>
+                                <div class="holding-name">Tesla Inc.</div>
+                            </div>
+                            <div class="holding-price">
+                                <div class="current-price">$248.30</div>
+                                <div class="price-change negative">-1.42%</div>
+                            </div>
+                        </div>
+                        <div class="holding-details">
+                            <div class="detail-item">
+                                <span class="detail-label">Shares</span>
+                                <span class="detail-value">2</span>
+                            </div>
+                            <div class="detail-item">
+                                <span class="detail-label">Value</span>
+                                <span class="detail-value">$496.60</span>
+                            </div>
+                            <div class="detail-item">
+                                <span class="detail-label">Gain/Loss</span>
+                                <span class="detail-value negative">-$42.15</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Stock Item 4 -->
+                    <div class="holding-card">
+                        <div class="holding-header">
+                            <div class="holding-info">
+                                <div class="holding-symbol">NVDA</div>
+                                <div class="holding-name">NVIDIA Corp.</div>
+                            </div>
+                            <div class="holding-price">
+                                <div class="current-price">$892.15</div>
+                                <div class="price-change positive">+3.27%</div>
+                            </div>
+                        </div>
+                        <div class="holding-details">
+                            <div class="detail-item">
+                                <span class="detail-label">Shares</span>
+                                <span class="detail-value">1</span>
+                            </div>
+                            <div class="detail-item">
+                                <span class="detail-label">Value</span>
+                                <span class="detail-value">$892.15</span>
+                            </div>
+                            <div class="detail-item">
+                                <span class="detail-label">Gain/Loss</span>
+                                <span class="detail-value positive">+$25.80</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ETFs Section (Hidden by default) -->
+            <section class="invest-section hidden" id="etfs-section">
+                <div class="section-header">
+                    <h3>🏢 Your ETFs</h3>
+                    <a href="#" class="see-all">+ Add ETF →</a>
+                </div>
+
+                <div class="holdings-list">
+                    <!-- ETF Item 1 -->
+                    <div class="holding-card">
+                        <div class="holding-header">
+                            <div class="holding-info">
+                                <div class="holding-symbol">VOO</div>
+                                <div class="holding-name">Vanguard S&P 500 ETF</div>
+                            </div>
+                            <div class="holding-price">
+                                <div class="current-price">$492.38</div>
+                                <div class="price-change positive">+2.11%</div>
+                            </div>
+                        </div>
+                        <div class="holding-details">
+                            <div class="detail-item">
+                                <span class="detail-label">Shares</span>
+                                <span class="detail-value">8</span>
+                            </div>
+                            <div class="detail-item">
+                                <span class="detail-label">Value</span>
+                                <span class="detail-value">$3,939.04</span>
+                            </div>
+                            <div class="detail-item">
+                                <span class="detail-label">Gain/Loss</span>
+                                <span class="detail-value positive">+$412.50</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- ETF Item 2 -->
+                    <div class="holding-card">
+                        <div class="holding-header">
+                            <div class="holding-info">
+                                <div class="holding-symbol">QQQ</div>
+                                <div class="holding-name">Invesco QQQ Trust Series 1</div>
+                            </div>
+                            <div class="holding-price">
+                                <div class="current-price">$408.75</div>
+                                <div class="price-change positive">+1.75%</div>
+                            </div>
+                        </div>
+                        <div class="holding-details">
+                            <div class="detail-item">
+                                <span class="detail-label">Shares</span>
+                                <span class="detail-value">4</span>
+                            </div>
+                            <div class="detail-item">
+                                <span class="detail-label">Value</span>
+                                <span class="detail-value">$1,635.00</span>
+                            </div>
+                            <div class="detail-item">
+                                <span class="detail-label">Gain/Loss</span>
+                                <span class="detail-value positive">+$187.30</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- ETF Item 3 -->
+                    <div class="holding-card">
+                        <div class="holding-header">
+                            <div class="holding-info">
+                                <div class="holding-symbol">VTI</div>
+                                <div class="holding-name">Vanguard Total Stock Market</div>
+                            </div>
+                            <div class="holding-price">
+                                <div class="current-price">$256.82</div>
+                                <div class="price-change positive">+1.45%</div>
+                            </div>
+                        </div>
+                        <div class="holding-details">
+                            <div class="detail-item">
+                                <span class="detail-label">Shares</span>
+                                <span class="detail-value">6</span>
+                            </div>
+                            <div class="detail-item">
+                                <span class="detail-label">Value</span>
+                                <span class="detail-value">$1,540.92</span>
+                            </div>
+                            <div class="detail-item">
+                                <span class="detail-label">Gain/Loss</span>
+                                <span class="detail-value positive">+$95.75</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Cryptocurrencies Section (Hidden by default) -->
+            <section class="invest-section hidden" id="crypto-section">
+                <div class="section-header">
+                    <h3>₿ Your Crypto Holdings</h3>
+                    <a href="#" class="see-all">+ Add Crypto →</a>
+                </div>
+
+                <div class="holdings-list">
+                    <!-- Crypto Item 1 -->
+                    <div class="holding-card">
+                        <div class="holding-header">
+                            <div class="holding-info">
+                                <div class="holding-symbol">BTC</div>
+                                <div class="holding-name">Bitcoin</div>
+                            </div>
+                            <div class="holding-price">
+                                <div class="current-price">$68,432.50</div>
+                                <div class="price-change positive">+5.42%</div>
+                            </div>
+                        </div>
+                        <div class="holding-details">
+                            <div class="detail-item">
+                                <span class="detail-label">Amount</span>
+                                <span class="detail-value">0.15 BTC</span>
+                            </div>
+                            <div class="detail-item">
+                                <span class="detail-label">Value</span>
+                                <span class="detail-value">$10,264.88</span>
+                            </div>
+                            <div class="detail-item">
+                                <span class="detail-label">Gain/Loss</span>
+                                <span class="detail-value positive">+$527.20</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Crypto Item 2 -->
+                    <div class="holding-card">
+                        <div class="holding-header">
+                            <div class="holding-info">
+                                <div class="holding-symbol">ETH</div>
+                                <div class="holding-name">Ethereum</div>
+                            </div>
+                            <div class="holding-price">
+                                <div class="current-price">$3,892.75</div>
+                                <div class="price-change positive">+3.18%</div>
+                            </div>
+                        </div>
+                        <div class="holding-details">
+                            <div class="detail-item">
+                                <span class="detail-label">Amount</span>
+                                <span class="detail-value">0.8 ETH</span>
+                            </div>
+                            <div class="detail-item">
+                                <span class="detail-label">Value</span>
+                                <span class="detail-value">$3,114.20</span>
+                            </div>
+                            <div class="detail-item">
+                                <span class="detail-label">Gain/Loss</span>
+                                <span class="detail-value positive">+$184.50</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Crypto Item 3 -->
+                    <div class="holding-card">
+                        <div class="holding-header">
+                            <div class="holding-info">
+                                <div class="holding-symbol">SOL</div>
+                                <div class="holding-name">Solana</div>
+                            </div>
+                            <div class="holding-price">
+                                <div class="current-price">$178.50</div>
+                                <div class="price-change negative">-2.15%</div>
+                            </div>
+                        </div>
+                        <div class="holding-details">
+                            <div class="detail-item">
+                                <span class="detail-label">Amount</span>
+                                <span class="detail-value">15.5 SOL</span>
+                            </div>
+                            <div class="detail-item">
+                                <span class="detail-label">Value</span>
+                                <span class="detail-value">$2,766.75</span>
+                            </div>
+                            <div class="detail-item">
+                                <span class="detail-label">Gain/Loss</span>
+                                <span class="detail-value negative">-$182.40</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Prediction Markets Section (Hidden by default) -->
+            <section class="invest-section hidden" id="prediction-section">
+                <div class="section-header">
+                    <h3>🎲 Prediction Markets</h3>
+                    <a href="#" class="see-all">Browse Markets →</a>
+                </div>
+
+                <!-- Market Platform Tabs -->
+                <div class="market-platforms">
+                    <button class="platform-btn active" data-platform="kalshi">
+                        <span class="platform-logo">📊</span>
+                        <span class="platform-name">Kalshi</span>
+                    </button>
+                    <button class="platform-btn" data-platform="polymarket">
+                        <span class="platform-logo">🎯</span>
+                        <span class="platform-name">Polymarket</span>
+                    </button>
+                </div>
+
+                <!-- Kalshi Markets -->
+                <div class="market-list" id="kalshi-markets">
+                    <div class="market-card">
+                        <div class="market-header">
+                            <div class="market-title">Will S&P 500 close above 5,500?</div>
+                            <div class="market-platform-badge">Kalshi</div>
+                        </div>
+                        <div class="market-details">
+                            <div class="market-odds">
+                                <div class="odds-item">
+                                    <div class="odds-label">YES</div>
+                                    <div class="odds-value">72%</div>
+                                    <div class="odds-price">$0.72</div>
+                                </div>
+                                <div class="odds-item">
+                                    <div class="odds-label">NO</div>
+                                    <div class="odds-value">28%</div>
+                                    <div class="odds-price">$0.28</div>
+                                </div>
+                            </div>
+                            <div class="market-expiry">Closes: May 31, 2026</div>
+                        </div>
+                        <div class="market-position">
+                            <span class="position-label">Your Position:</span>
+                            <span class="position-amount">$250 YES</span>
+                        </div>
+                    </div>
+
+                    <div class="market-card">
+                        <div class="market-header">
+                            <div class="market-title">Will Bitcoin reach $70,000 by June?</div>
+                            <div class="market-platform-badge">Kalshi</div>
+                        </div>
+                        <div class="market-details">
+                            <div class="market-odds">
+                                <div class="odds-item">
+                                    <div class="odds-label">YES</div>
+                                    <div class="odds-value">68%</div>
+                                    <div class="odds-price">$0.68</div>
+                                </div>
+                                <div class="odds-item">
+                                    <div class="odds-label">NO</div>
+                                    <div class="odds-value">32%</div>
+                                    <div class="odds-price">$0.32</div>
+                                </div>
+                            </div>
+                            <div class="market-expiry">Closes: June 30, 2026</div>
+                        </div>
+                        <div class="market-position">
+                            <span class="position-label">Your Position:</span>
+                            <span class="position-amount">$180 YES</span>
+                        </div>
+                    </div>
+
+                    <div class="market-card">
+                        <div class="market-header">
+                            <div class="market-title">Fed to raise rates in next FOMC?</div>
+                            <div class="market-platform-badge">Kalshi</div>
+                        </div>
+                        <div class="market-details">
+                            <div class="market-odds">
+                                <div class="odds-item">
+                                    <div class="odds-label">YES</div>
+                                    <div class="odds-value">35%</div>
+                                    <div class="odds-price">$0.35</div>
+                                </div>
+                                <div class="odds-item">
+                                    <div class="odds-label">NO</div>
+                                    <div class="odds-value">65%</div>
+                                    <div class="odds-price">$0.65</div>
+                                </div>
+                            </div>
+                            <div class="market-expiry">Closes: May 15, 2026</div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Polymarket Markets (Hidden) -->
+                <div class="market-list hidden" id="polymarket-markets">
+                    <div class="market-card">
+                        <div class="market-header">
+                            <div class="market-title">Will Ethereum ETF be approved by June?</div>
+                            <div class="market-platform-badge">Polymarket</div>
+                        </div>
+                        <div class="market-details">
+                            <div class="market-odds">
+                                <div class="odds-item">
+                                    <div class="odds-label">YES</div>
+                                    <div class="odds-value">85%</div>
+                                    <div class="odds-price">$0.85</div>
+                                </div>
+                                <div class="odds-item">
+                                    <div class="odds-label">NO</div>
+                                    <div class="odds-value">15%</div>
+                                    <div class="odds-price">$0.15</div>
+                                </div>
+                            </div>
+                            <div class="market-expiry">Closes: June 30, 2026</div>
+                        </div>
+                        <div class="market-position">
+                            <span class="position-label">Your Position:</span>
+                            <span class="position-amount">$300 YES</span>
+                        </div>
+                    </div>
+
+                    <div class="market-card">
+                        <div class="market-header">
+                            <div class="market-title">Will Apple announce new AI features?</div>
+                            <div class="market-platform-badge">Polymarket</div>
+                        </div>
+                        <div class="market-details">
+                            <div class="market-odds">
+                                <div class="odds-item">
+                                    <div class="odds-label">YES</div>
+                                    <div class="odds-value">92%</div>
+                                    <div class="odds-price">$0.92</div>
+                                </div>
+                                <div class="odds-item">
+                                    <div class="odds-label">NO</div>
+                                    <div class="odds-value">8%</div>
+                                    <div class="odds-price">$0.08</div>
+                                </div>
+                            </div>
+                            <div class="market-expiry">Closes: July 15, 2026</div>
+                        </div>
+                    </div>
+
+                    <div class="market-card">
+                        <div class="market-header">
+                            <div class="market-title">Trump to win 2024 election?</div>
+                            <div class="market-platform-badge">Polymarket</div>
+                        </div>
+                        <div class="market-details">
+                            <div class="market-odds">
+                                <div class="odds-item">
+                                    <div class="odds-label">YES</div>
+                                    <div class="odds-value">52%</div>
+                                    <div class="odds-price">$0.52</div>
+                                </div>
+                                <div class="odds-item">
+                                    <div class="odds-label">NO</div>
+                                    <div class="odds-value">48%</div>
+                                    <div class="odds-price">$0.48</div>
+                                </div>
+                            </div>
+                            <div class="market-expiry">Closes: November 6, 2024</div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Watchlist Section -->
+            <section class="invest-section">
+                <div class="section-header">
+                    <h3>👁️ Watchlist</h3>
+                    <a href="#" class="see-all">+ Add →</a>
+                </div>
+
+                <div class="watchlist-grid">
+                    <div class="watchlist-item">
+                        <div class="watchlist-symbol">GOOGL</div>
+                        <div class="watchlist-name">Google</div>
+                        <div class="watchlist-price">$152.87</div>
+                        <div class="watchlist-change positive">+2.34%</div>
+                    </div>
+
+                    <div class="watchlist-item">
+                        <div class="watchlist-symbol">AMD</div>
+                        <div class="watchlist-name">AMD</div>
+                        <div class="watchlist-price">$178.50</div>
+                        <div class="watchlist-change negative">-1.12%</div>
+                    </div>
+
+                    <div class="watchlist-item">
+                        <div class="watchlist-symbol">XRP</div>
+                        <div class="watchlist-name">Ripple</div>
+                        <div class="watchlist-price">$2.87</div>
+                        <div class="watchlist-change positive">+7.25%</div>
+                    </div>
+
+                    <div class="watchlist-item">
+                        <div class="watchlist-symbol">SPY</div>
+                        <div class="watchlist-name">SPDR S&P 500</div>
+                        <div class="watchlist-price">$486.42</div>
+                        <div class="watchlist-change positive">+1.92%</div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Recent Transactions -->
+            <section class="invest-section">
+                <div class="section-header">
+                    <h3>📋 Recent Transactions</h3>
+                    <a href="#" class="see-all">View All →</a>
+                </div>
+
+                <div class="transactions-list">
+                    <div class="transaction-item">
+                        <div class="transaction-icon">📈</div>
+                        <div class="transaction-details">
+                            <div class="transaction-type">Bought AAPL</div>
+                            <div class="transaction-time">Today at 2:45 PM</div>
+                        </div>
+                        <div class="transaction-amount">-$947.25</div>
+                    </div>
+
+                    <div class="transaction-item">
+                        <div class="transaction-icon">₿</div>
+                        <div class="transaction-details">
+                            <div class="transaction-type">Sold 0.05 BTC</div>
+                            <div class="transaction-time">Yesterday at 10:20 AM</div>
+                        </div>
+                        <div class="transaction-amount positive">+$3,421.60</div>
+                    </div>
+
+                    <div class="transaction-item">
+                        <div class="transaction-icon">🎯</div>
+                        <div class="transaction-details">
+                            <div class="transaction-type">Prediction Win: Fed Rate</div>
+                            <div class="transaction-time">3 days ago</div>
+                        </div>
+                        <div class="transaction-amount positive">+$75.00</div>
+                    </div>
+
+                    <div class="transaction-item">
+                        <div class="transaction-icon">💳</div>
+                        <div class="transaction-details">
+                            <div class="transaction-type">Cash Deposit</div>
+                            <div class="transaction-time">1 week ago</div>
+                        </div>
+                        <div class="transaction-amount positive">+$2,000.00</div>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- Bottom Navigation Toolbar -->
+        <nav class="nav-toolbar">
+            <a href="index.html" class="nav-btn">
+                <span class="nav-icon">🏪</span>
+                <span class="nav-label">Store</span>
+            </a>
+            <a href="rewards.html" class="nav-btn">
+                <span class="nav-icon">🎁</span>
+                <span class="nav-label">Rewards</span>
+            </a>
+            <a href="bank.html" class="nav-btn">
+                <span class="nav-icon">🏦</span>
+                <span class="nav-label">Bank</span>
+            </a>
+            <a href="invest.html" class="nav-btn active">
+                <span class="nav-icon">💼</span>
+                <span class="nav-label">Invest</span>
+            </a>
+            <a href="#" class="nav-btn">
+                <span class="nav-icon">👤</span>
+                <span class="nav-label">Account</span>
+            </a>
+        </nav>
+    </div>
+
+    <script src="invest-script.js"></script>
+</body>
+</html>
