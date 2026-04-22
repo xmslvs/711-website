@@ -1,0 +1,301 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>711 Campus - Bank Services</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Main App Container -->
+    <div class="app-container">
+        <!-- Header -->
+        <header class="header">
+            <div class="header-top">
+                <div class="location-selector">
+                    <span class="location-icon">📍</span>
+                    <div class="location-info">
+                        <div class="location-label">Stanford University</div>
+                        <div class="location-detail">Memorial Church Area</div>
+                    </div>
+                    <span class="dropdown-arrow">▼</span>
+                </div>
+                <div class="header-actions">
+                    <button class="search-btn" id="searchBtn">🔍</button>
+                    <button class="notification-btn" id="notificationBtn">🔔</button>
+                </div>
+            </div>
+        </header>
+
+        <!-- Main Content -->
+        <main class="main-content bank-content">
+            <!-- Balance Card Section -->
+            <section class="bank-section">
+                <h2 class="bank-page-title">🏦 Campus Bank</h2>
+                
+                <div class="balance-card">
+                    <div class="balance-label">Checking Account Balance</div>
+                    <div class="balance-amount">$1,247.50</div>
+                    <div class="balance-info">
+                        <div class="balance-account">
+                            <span class="balance-type">Campus Checking</span>
+                            <span class="balance-number">•••• 4521</span>
+                        </div>
+                        <div class="balance-actions">
+                            <button class="balance-btn" id="transferBtn">Transfer</button>
+                            <button class="balance-btn" id="payBtn">Pay Bills</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Quick Stats -->
+                <div class="bank-stats">
+                    <div class="bank-stat">
+                        <div class="bank-stat-value">$847.50</div>
+                        <div class="bank-stat-label">Savings Account</div>
+                    </div>
+                    <div class="bank-stat">
+                        <div class="bank-stat-value">$0.00</div>
+                        <div class="bank-stat-label">Credit Used</div>
+                    </div>
+                    <div class="bank-stat">
+                        <div class="bank-stat-value">5</div>
+                        <div class="bank-stat-label">Pending</div>
+                    </div>
+                    <div class="bank-stat">
+                        <div class="bank-stat-value">✓</div>
+                        <div class="bank-stat-label">Good Standing</div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Bank Features Section -->
+            <section class="bank-section">
+                <h3>⚡ Quick Features</h3>
+                <div class="bank-features">
+                    <div class="feature-card" id="depositBtn">
+                        <div class="feature-icon">💰</div>
+                        <h4>Deposits</h4>
+                        <p>Mobile check deposit</p>
+                    </div>
+                    <div class="feature-card" id="withdrawBtn">
+                        <div class="feature-icon">💳</div>
+                        <h4>Withdraw</h4>
+                        <p>From any ATM</p>
+                    </div>
+                    <div class="feature-card" id="transferBtn2">
+                        <div class="feature-icon">↔️</div>
+                        <h4>Transfer</h4>
+                        <p>Between accounts</p>
+                    </div>
+                    <div class="feature-card" id="loanBtn">
+                        <div class="feature-icon">📊</div>
+                        <h4>Student Loans</h4>
+                        <p>Manage your loans</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Nearby ATMs Section -->
+            <section class="bank-section">
+                <div class="section-header">
+                    <h3>🏧 Nearby ATMs & Branches</h3>
+                    <a href="#" class="see-all" id="viewMapBtn">View Map →</a>
+                </div>
+
+                <div class="atm-locator">
+                    <div class="atm-card">
+                        <div class="atm-icon">🏧</div>
+                        <div class="atm-info">
+                            <div class="atm-name">Stanford Shopping Center ATM</div>
+                            <div class="atm-address">3000 El Camino Real, Palo Alto, CA 94306</div>
+                            <div class="atm-distance">📍 0.3 miles away</div>
+                        </div>
+                        <div class="atm-actions">
+                            <button class="atm-btn" id="directions1">Directions</button>
+                            <button class="atm-btn" id="call1">Call</button>
+                        </div>
+                    </div>
+
+                    <div class="atm-card">
+                        <div class="atm-icon">🏦</div>
+                        <div class="atm-info">
+                            <div class="atm-name">Campus Bank Branch - Palo Alto</div>
+                            <div class="atm-address">285 Hamilton Ave, Palo Alto, CA 94301</div>
+                            <div class="atm-distance">📍 0.8 miles away</div>
+                        </div>
+                        <div class="atm-actions">
+                            <button class="atm-btn" id="directions2">Directions</button>
+                            <button class="atm-btn" id="call2">Call</button>
+                        </div>
+                    </div>
+
+                    <div class="atm-card">
+                        <div class="atm-icon">🏧</div>
+                        <div class="atm-info">
+                            <div class="atm-name">Memorial Church ATM</div>
+                            <div class="atm-address">Stanford University Campus, Palo Alto, CA</div>
+                            <div class="atm-distance">📍 0.5 miles away</div>
+                        </div>
+                        <div class="atm-actions">
+                            <button class="atm-btn" id="directions3">Directions</button>
+                            <button class="atm-btn" id="call3">Call</button>
+                        </div>
+                    </div>
+
+                    <div class="atm-card">
+                        <div class="atm-icon">🏧</div>
+                        <div class="atm-info">
+                            <div class="atm-name">Downtown Palo Alto ATM</div>
+                            <div class="atm-address">428 University Ave, Palo Alto, CA 94301</div>
+                            <div class="atm-distance">📍 1.2 miles away</div>
+                        </div>
+                        <div class="atm-actions">
+                            <button class="atm-btn" id="directions4">Directions</button>
+                            <button class="atm-btn" id="call4">Call</button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Recent Transactions Section -->
+            <section class="bank-section">
+                <div class="section-header">
+                    <h3>📋 Recent Transactions</h3>
+                    <a href="#" class="see-all" id="viewAllBtn">View All →</a>
+                </div>
+
+                <div class="transaction-list">
+                    <div class="transaction-item credit">
+                        <div class="transaction-details">
+                            <div class="transaction-name">Direct Deposit</div>
+                            <div class="transaction-time">Apr 20, 2026 • 9:15 AM</div>
+                        </div>
+                        <div class="transaction-amount">+$850.00</div>
+                    </div>
+
+                    <div class="transaction-item debit">
+                        <div class="transaction-details">
+                            <div class="transaction-name">Taco Bell Purchase</div>
+                            <div class="transaction-time">Apr 19, 2026 • 12:45 PM</div>
+                        </div>
+                        <div class="transaction-amount">-$12.50</div>
+                    </div>
+
+                    <div class="transaction-item debit">
+                        <div class="transaction-details">
+                            <div class="transaction-name">NetflixMembership</div>
+                            <div class="transaction-time">Apr 18, 2026 • 11:00 PM</div>
+                        </div>
+                        <div class="transaction-amount">-$15.99</div>
+                    </div>
+
+                    <div class="transaction-item debit">
+                        <div class="transaction-details">
+                            <div class="transaction-name">McDonald's</div>
+                            <div class="transaction-time">Apr 17, 2026 • 6:30 PM</div>
+                        </div>
+                        <div class="transaction-amount">-$8.75</div>
+                    </div>
+
+                    <div class="transaction-item credit">
+                        <div class="transaction-details">
+                            <div class="transaction-name">Campus Work Payment</div>
+                            <div class="transaction-time">Apr 15, 2026 • 3:00 PM</div>
+                        </div>
+                        <div class="transaction-amount">+$150.00</div>
+                    </div>
+
+                    <div class="transaction-item debit">
+                        <div class="transaction-details">
+                            <div class="transaction-name">Amazon Purchase</div>
+                            <div class="transaction-time">Apr 14, 2026 • 2:15 PM</div>
+                        </div>
+                        <div class="transaction-amount">-$45.99</div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Account Security Section -->
+            <section class="bank-section">
+                <h3>🔒 Account Security</h3>
+                <div class="bank-features">
+                    <div class="feature-card" id="passwordBtn">
+                        <div class="feature-icon">🔐</div>
+                        <h4>Password</h4>
+                        <p>Change password</p>
+                    </div>
+                    <div class="feature-card" id="notificationsBtn">
+                        <div class="feature-icon">🔔</div>
+                        <h4>Alerts</h4>
+                        <p>Transaction alerts</p>
+                    </div>
+                    <div class="feature-card" id="cardLockBtn">
+                        <div class="feature-icon">🚫</div>
+                        <h4>Card Lock</h4>
+                        <p>Lock your card</p>
+                    </div>
+                    <div class="feature-card" id="supportBtn">
+                        <div class="feature-icon">💬</div>
+                        <h4>Support</h4>
+                        <p>Contact support</p>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Financial Tips Section -->
+            <section class="bank-section">
+                <h3>💡 Financial Tips for Students</h3>
+                <div class="bank-features">
+                    <div class="feature-card">
+                        <div class="feature-icon">📈</div>
+                        <h4>Build Credit</h4>
+                        <p>Responsible borrowing habits</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">💰</div>
+                        <h4>Save Money</h4>
+                        <p>Automatic savings tools</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">📊</div>
+                        <h4>Budget</h4>
+                        <p>Track your spending</p>
+                    </div>
+                    <div class="feature-card">
+                        <div class="feature-icon">🎓</div>
+                        <h4>Education</h4>
+                        <p>Financial literacy programs</p>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- Bottom Navigation Toolbar -->
+        <nav class="nav-toolbar">
+            <a href="index.html" class="nav-btn" data-tab="items">
+                <span class="nav-icon">🛍️</span>
+                <span class="nav-label">Items</span>
+            </a>
+            <a href="index.html" class="nav-btn" data-tab="delivery">
+                <span class="nav-icon">🚚</span>
+                <span class="nav-label">Delivery</span>
+            </a>
+            <a href="index.html" class="nav-btn" data-tab="deals">
+                <span class="nav-icon">🎉</span>
+                <span class="nav-label">Deals</span>
+            </a>
+            <a href="rewards.html" class="nav-btn" data-tab="rewards">
+                <span class="nav-icon">⭐</span>
+                <span class="nav-label">Rewards</span>
+            </a>
+            <a href="bank.html" class="nav-btn active" data-tab="bank">
+                <span class="nav-icon">🏦</span>
+                <span class="nav-label">Bank</span>
+            </a>
+        </nav>
+    </div>
+
+    <script src="bank-script.js"></script>
+</body>
+</html>
