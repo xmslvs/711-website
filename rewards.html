@@ -1,0 +1,286 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>711 Campus - Rewards & Savings</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+<body>
+    <!-- Main App Container -->
+    <div class="app-container">
+        <!-- Header -->
+        <header class="header">
+            <div class="header-top">
+                <div class="location-selector">
+                    <span class="location-icon">📍</span>
+                    <div class="location-info">
+                        <div class="location-label">Stanford University</div>
+                        <div class="location-detail">Memorial Church Area</div>
+                    </div>
+                    <span class="dropdown-arrow">▼</span>
+                </div>
+                <div class="header-actions">
+                    <button class="search-btn" id="searchBtn">🔍</button>
+                    <button class="notification-btn" id="notificationBtn">🔔</button>
+                </div>
+            </div>
+        </header>
+
+        <!-- Main Content -->
+        <main class="main-content rewards-content">
+            <!-- Savings Overview Section -->
+            <section class="rewards-section">
+                <h2 class="page-title">💰 Your Savings & Rewards</h2>
+                
+                <!-- Savings Card -->
+                <div class="savings-overview">
+                    <div class="savings-card">
+                        <div class="savings-label">Total Savings</div>
+                        <div class="savings-amount">$247.56</div>
+                        <div class="savings-period">This Month</div>
+                        <div class="savings-icon">🎉</div>
+                    </div>
+                    
+                    <div class="savings-stats">
+                        <div class="stat-item">
+                            <div class="stat-value">1,850</div>
+                            <div class="stat-label">Reward Points</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-value">$18.50</div>
+                            <div class="stat-label">Points Value</div>
+                        </div>
+                        <div class="stat-item">
+                            <div class="stat-value">12</div>
+                            <div class="stat-label">Transactions</div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Monthly Spending Analytics Section -->
+            <section class="rewards-section">
+                <div class="section-header">
+                    <h3>📊 Monthly Spending by Category</h3>
+                    <select id="monthSelector" class="month-selector">
+                        <option value="april">April 2026</option>
+                        <option value="march">March 2026</option>
+                        <option value="february">February 2026</option>
+                        <option value="january">January 2026</option>
+                    </select>
+                </div>
+
+                <div class="chart-container">
+                    <canvas id="spendingChart"></canvas>
+                </div>
+
+                <div class="spending-breakdown">
+                    <div class="breakdown-item">
+                        <div class="breakdown-label">
+                            <span class="color-dot" style="background-color: #FF6B6B;"></span>
+                            Snacks & Drinks
+                        </div>
+                        <div class="breakdown-amount">$89.50</div>
+                        <div class="breakdown-percentage">42%</div>
+                    </div>
+                    <div class="breakdown-item">
+                        <div class="breakdown-label">
+                            <span class="color-dot" style="background-color: #4ECDC4;"></span>
+                            Food & Meals
+                        </div>
+                        <div class="breakdown-amount">$62.30</div>
+                        <div class="breakdown-percentage">29%</div>
+                    </div>
+                    <div class="breakdown-item">
+                        <div class="breakdown-label">
+                            <span class="color-dot" style="background-color: #FFE66D;"></span>
+                            Coffee & Energy
+                        </div>
+                        <div class="breakdown-amount">$38.90</div>
+                        <div class="breakdown-percentage">18%</div>
+                    </div>
+                    <div class="breakdown-item">
+                        <div class="breakdown-label">
+                            <span class="color-dot" style="background-color: #95E1D3;"></span>
+                            Other
+                        </div>
+                        <div class="breakdown-amount">$18.45</div>
+                        <div class="breakdown-percentage">11%</div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Spending Limits Section -->
+            <section class="rewards-section">
+                <div class="section-header">
+                    <h3>🎯 Your Spending Limits</h3>
+                    <a href="#" class="edit-limits-btn">Edit</a>
+                </div>
+
+                <div class="limits-tracker">
+                    <div class="limit-item">
+                        <div class="limit-header">
+                            <span class="limit-category">🥤 Snacks & Drinks</span>
+                            <span class="limit-info">$89.50 / $150.00</span>
+                        </div>
+                        <div class="limit-bar">
+                            <div class="limit-fill" style="width: 59.67%;"></div>
+                        </div>
+                        <div class="limit-status">$60.50 remaining</div>
+                    </div>
+
+                    <div class="limit-item">
+                        <div class="limit-header">
+                            <span class="limit-category">🍔 Food & Meals</span>
+                            <span class="limit-info">$62.30 / $100.00</span>
+                        </div>
+                        <div class="limit-bar">
+                            <div class="limit-fill" style="width: 62.30%;"></div>
+                        </div>
+                        <div class="limit-status">$37.70 remaining</div>
+                    </div>
+
+                    <div class="limit-item">
+                        <div class="limit-header">
+                            <span class="limit-category">☕ Coffee & Energy</span>
+                            <span class="limit-info">$38.90 / $75.00</span>
+                        </div>
+                        <div class="limit-bar">
+                            <div class="limit-fill" style="width: 51.87%;"></div>
+                        </div>
+                        <div class="limit-status">$36.10 remaining</div>
+                    </div>
+
+                    <div class="limit-item">
+                        <div class="limit-header">
+                            <span class="limit-category">🛍️ Total Monthly</span>
+                            <span class="limit-info">$210.15 / $300.00</span>
+                        </div>
+                        <div class="limit-bar">
+                            <div class="limit-fill" style="width: 70.05%; background-color: #4ECDC4;"></div>
+                        </div>
+                        <div class="limit-status">$89.85 remaining</div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Financial Education Gallery Section -->
+            <section class="rewards-section">
+                <div class="section-header">
+                    <h3>📚 Financial Basics & Tips</h3>
+                    <a href="#" class="see-all">See All →</a>
+                </div>
+
+                <div class="education-gallery">
+                    <article class="education-card">
+                        <div class="education-icon">💡</div>
+                        <h4>The 50/30/20 Budget Rule</h4>
+                        <p>Allocate 50% to needs, 30% to wants, and 20% to savings. This helps college students manage limited budgets effectively.</p>
+                        <div class="education-time">5 min read</div>
+                    </article>
+
+                    <article class="education-card">
+                        <div class="education-icon">🎯</div>
+                        <h4>Set Smart Spending Goals</h4>
+                        <p>Create realistic monthly spending targets for different categories. Track against these limits to build better financial habits.</p>
+                        <div class="education-time">4 min read</div>
+                    </article>
+
+                    <article class="education-card">
+                        <div class="education-icon">🏦</div>
+                        <h4>Emergency Fund Basics</h4>
+                        <p>Build an emergency fund with 3-6 months of expenses. Start small with 10% of your earnings and grow it over time.</p>
+                        <div class="education-time">6 min read</div>
+                    </article>
+
+                    <article class="education-card">
+                        <div class="education-icon">📈</div>
+                        <h4>Track & Analyze Spending</h4>
+                        <p>Review your spending patterns monthly. Identify trends and opportunities to cut unnecessary expenses without sacrificing quality of life.</p>
+                        <div class="education-time">5 min read</div>
+                    </article>
+
+                    <article class="education-card">
+                        <div class="education-icon">💳</div>
+                        <h4>Smart Credit Card Use</h4>
+                        <p>Build credit responsibly. Use rewards programs strategically, pay full balances on time, and avoid overspending just for points.</p>
+                        <div class="education-time">7 min read</div>
+                    </article>
+
+                    <article class="education-card">
+                        <div class="education-icon">🤝</div>
+                        <h4>College Discounts & Deals</h4>
+                        <p>Maximize student discounts through campus partnerships. Apps like 711 Campus help you save money on everyday purchases.</p>
+                        <div class="education-time">4 min read</div>
+                    </article>
+
+                    <article class="education-card">
+                        <div class="education-icon">⚡</div>
+                        <h4>Reduce Daily Expenses</h4>
+                        <p>Small changes add up. Skip daily coffee shop runs, buy in bulk, and use campus resources to save hundreds monthly.</p>
+                        <div class="education-time">5 min read</div>
+                    </article>
+
+                    <article class="education-card">
+                        <div class="education-icon">🎓</div>
+                        <h4>Student Loan Basics</h4>
+                        <p>Understand federal vs. private loans. Learn about income-driven repayment plans and strategies to minimize debt after graduation.</p>
+                        <div class="education-time">8 min read</div>
+                    </article>
+                </div>
+            </section>
+
+            <!-- Quick Actions Section -->
+            <section class="rewards-section">
+                <h3>⚡ Quick Actions</h3>
+                <div class="quick-actions">
+                    <button class="action-btn primary">
+                        <span class="action-icon">💰</span>
+                        <span>Redeem Points</span>
+                    </button>
+                    <button class="action-btn">
+                        <span class="action-icon">📊</span>
+                        <span>Download Report</span>
+                    </button>
+                    <button class="action-btn">
+                        <span class="action-icon">🔔</span>
+                        <span>Set Alerts</span>
+                    </button>
+                    <button class="action-btn">
+                        <span class="action-icon">💬</span>
+                        <span>Get Advice</span>
+                    </button>
+                </div>
+            </section>
+        </main>
+
+        <!-- Bottom Navigation Toolbar -->
+        <nav class="nav-toolbar">
+            <a href="index.html" class="nav-btn" data-tab="items">
+                <span class="nav-icon">🛍️</span>
+                <span class="nav-label">Items</span>
+            </a>
+            <a href="index.html" class="nav-btn" data-tab="delivery">
+                <span class="nav-icon">🚚</span>
+                <span class="nav-label">Delivery</span>
+            </a>
+            <a href="index.html" class="nav-btn" data-tab="deals">
+                <span class="nav-icon">🎉</span>
+                <span class="nav-label">Deals</span>
+            </a>
+            <a href="rewards.html" class="nav-btn active" data-tab="rewards">
+                <span class="nav-icon">⭐</span>
+                <span class="nav-label">Rewards</span>
+            </a>
+            <a href="index.html" class="nav-btn" data-tab="account">
+                <span class="nav-icon">👤</span>
+                <span class="nav-label">Account</span>
+            </a>
+        </nav>
+    </div>
+
+    <script src="rewards-script.js"></script>
+</body>
+</html>
